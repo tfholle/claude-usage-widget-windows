@@ -1,0 +1,7 @@
+# Text files are stored with LF and checked out as the platform likes.
+* text=auto
+# Batch files must have Windows line endings to run reliably.
+*.cmd text eol=crlf
+*.docx binary
+*.png binary
+*.zip binary

@@ -1,0 +1,43 @@
+name: Bug report
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Never paste the contents of `.credentials.json` or any token: that is your Claude login.
+  - type: input
+    id: version
+    attributes:
+      label: Widget version
+      description: Right-click the widget. The version is in the grey line at the bottom of the menu.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+  - type: dropdown
+    id: claude-code
+    attributes:
+      label: Which Claude Code do you use?
+      options:
+        - The terminal version (claude.exe)
+        - The Claude Code extension for VS Code
+        - Both
+        - Something else
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw. Include the message at the bottom of the panel, if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: renew.log (optional)
+      description: Only for problems with renewing the login. The last lines of %LOCALAPPDATA%\ClaudeUsageWidget\renew.log. Remove anything you prefer not to share.
+      render: text

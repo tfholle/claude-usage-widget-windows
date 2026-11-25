@@ -1,0 +1,7 @@
+# Made by build.ps1 and release.ps1; not kept in git
+*.exe
+dist/
+
+# Backups and Office lock files
+*.bak*
+~$*
